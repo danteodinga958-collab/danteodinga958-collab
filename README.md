@@ -1,10 +1,10 @@
 # Daniel M. Odinga
 
-**AI Evaluation & Data Quality Professional | LLM Evaluation | Python Developer**
+**AI Evaluation & Data Quality Professional | Agent Reliability | Python Developer**
 
-I work at the intersection of AI evaluation, data quality, and software development. My experience includes assessing LLM responses against structured rubrics, annotating and validating datasets, and building Python tools that make evaluation workflows more reliable and reproducible.
+I work at the intersection of AI evaluation, agent reliability, data quality, and software development. My experience includes assessing LLM responses against structured rubrics, annotating and validating datasets, and building Python tools that make AI workflows more reliable and reproducible.
 
-**Explore my portfolio:** [AI Evaluation & Data Quality Portfolio](https://github.com/danteodinga958-collab/Dmoc-intl) — featuring an AI Response Evaluation Dashboard, a CSV Dataset Validator, automated tests, and GitHub Actions.
+**Explore my portfolio:** [AI Evaluation, Agent Reliability & Data Quality Portfolio](https://github.com/danteodinga958-collab/Dmoc-intl) · [Portfolio website source](https://github.com/danteodinga958-collab/Dmoc-intl/tree/main/docs) — featuring an AI Response Evaluation Dashboard, a CSV Dataset Validator, automated tests, and GitHub Actions.
 
 ## Professional experience
 
