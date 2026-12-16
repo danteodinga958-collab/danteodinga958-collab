@@ -1,39 +1,65 @@
-# Hi, I'm Daniel Odinga 👋
+# Daniel M. Odinga
 
-### AI Data Annotation | AI Response Evaluation | Data Quality | Python
+**AI Engineer / Evaluator | AI Data Annotation | LLM Evaluation | Python Developer**  
+Electrical and Electronics Engineering undergraduate
 
-I am an emerging AI data professional interested in helping make AI systems more accurate, useful, and reliable. My work and learning focus on careful evaluation, clear documentation, and consistent application of quality standards.
+I work across AI model evaluation, machine-learning data annotation, multimodal dataset quality assurance, and software development. My focus is on assessing AI outputs systematically, improving data quality, and building practical tools and workflows that make evaluation more consistent and reproducible.
 
-## What I work on
+## Professional experience
 
-- **AI data annotation:** reviewing and labeling data according to task guidelines.
-- **AI response evaluation:** assessing generated responses for accuracy, relevance, instruction-following, and clarity.
-- **Quality assurance:** identifying inconsistencies, documenting errors, and providing actionable feedback.
-- **Python and data validation:** building practical scripts and learning reproducible ways to check structured datasets.
-- **Transcription and data review:** handling language and audio-related data with attention to detail.
+- **AI Engineer / Evaluator — Handshake AI / Outlier AI** (2025–Present)  
+  Evaluate LLM outputs for accuracy, reasoning, relevance, clarity, and instruction adherence using structured rubrics. Document model errors and review dataset classification quality.
 
-## Tools and technologies
+- **Generalist / Data Annotator / Writer — Afterquery Experts** (2024–Present)  
+  Annotate and classify machine-learning data, assess AI-generated content, and build dashboards, database schemas, and workflows for evaluation results and human-preference feedback.
 
-- Python
-- Git and GitHub
-- CSV and structured data
-- Markdown
-- AI evaluation and annotation workflows
+- **AI Training & Technical Project Specialist — TELUS Digital** (2023–Present)  
+  Support multimodal AI training through dataset development and spatial, physical, and mechanical simulations. Work with text and speech annotation, technical documentation, and verification protocols.
 
-## Current focus
+- **AI Data Annotator — CrowdGen by Appen** (2023–2024)  
+  Transcribed and labeled audio for speech-recognition and natural-language-processing datasets.
 
-- Strengthening Python programming and validation skills.
-- Building practical projects related to dataset quality and AI response evaluation.
-- Developing clear, well-documented examples of my work.
+- **AI Research Participant — Prolific** (2022–2023)  
+  Evaluated AI responses for accuracy, relevance, and tone, providing structured human feedback.
 
-## Featured work
+## Core skills
 
-I use my repositories to document learning, experiments, and practical projects. Please check the repositories on my profile for the latest work.
+| Area | Skills and tools |
+|---|---|
+| AI and machine learning | LLM evaluation, prompt evaluation, response scoring, data annotation, text classification, speech transcription, dataset QA, human feedback, model calibration, autonomous AI agents |
+| Software development | Python, Next.js, Node.js, PostgreSQL, Redis, Tailwind CSS, Git, GitHub, CI/CD, debugging, unit testing |
+| Engineering and visualization | KiCad, Ngspice, FreeCAD, PCB design, CAD modeling, QGIS, ParaView, 3D Slicer, Blender |
+| Multimedia | Adobe Premiere Pro, Canva, video editing, graphic design, digital storytelling, multimedia production |
+
+## Selected technical projects
+
+- **AI evaluation tools:** Generative-AI benchmarking, output validation, and automated prompt-evaluation tools.
+- **Full-stack SaaS platform:** Multi-tenant application with authentication, query optimization, and distributed caching using Next.js, Node.js, PostgreSQL, Redis, and Tailwind CSS.
+- **CAD and electronics:** Mechanical assemblies, multilayer PCB design, and analog-circuit testing using FreeCAD, KiCad, and Ngspice.
+- **GIS and scientific visualization:** Terrain mapping, DICOM segmentation, and volumetric simulation workflows using QGIS, 3D Slicer, and ParaView.
+- **Additional development:** CI/CD support for NLP services, dataset preparation, Godot prototypes, and educational motion graphics.
+
+## Education
+
+**B.Sc. in Electrical and Electronics Engineering**  
+Murang’a University of Technology | 2022–Present
+
+## Certifications and skill assessments
+
+- insiderOne University: Python Programming Associate; AI Fundamentals Associate (November 2026)
+- Mercor: Mastering Model Mechanics; Introduction to Agents (November 2026)
+- micro1: AI Interview Certification (November 2026)
+- insiderOne verified assessments (November 2026): Python 99%, Machine Learning 92%, Data Annotation 81%, AI Response Scoring 81%, LLM Evaluation 80%
+
+## Current interests
+
+AI evaluation systems · Reliable datasets · Python automation · Multimodal AI · Human feedback workflows · Applied engineering software
 
 ## Connect
 
-- GitHub: [@danteodinga958-collab](https://github.com/danteodinga958-collab)
+- **LinkedIn:** [daniel-odinga](https://linkedin.com/in/daniel-odinga-6820b9362)
+- **GitHub:** [@danteodinga958-collab](https://github.com/danteodinga958-collab)
 
 ---
 
-*Open to learning, collaboration, and remote opportunities in AI data, annotation, evaluation, and quality assurance.*
+I’m interested in collaborating on practical projects in AI evaluation, data quality, Python tooling, and applied technology.
