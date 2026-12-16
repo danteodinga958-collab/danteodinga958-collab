@@ -31,9 +31,16 @@ I work across AI model evaluation, machine-learning data annotation, multimodal 
 | Engineering and visualization | KiCad, Ngspice, FreeCAD, PCB design, CAD modeling, QGIS, ParaView, 3D Slicer, Blender |
 | Multimedia | Adobe Premiere Pro, Canva, video editing, graphic design, digital storytelling, multimedia production |
 
-## Selected technical projects
+## Featured Python projects
 
-- **AI evaluation tools:** Generative-AI benchmarking, output validation, and automated prompt-evaluation tools.
+These projects are documented in my [AI & Data Quality Engineering Portfolio](https://github.com/danteodinga958-collab/Dmoc-intl).
+
+- **[AI Response Evaluation Dashboard](https://github.com/danteodinga958-collab/Dmoc-intl/tree/main/projects/ai-evaluation-dashboard)** — Streamlit dashboard for human-led rubric scoring, input validation, weighted analytics, and downloadable evaluation reports.
+- **[AI Response Evaluator](https://github.com/danteodinga958-collab/Dmoc-intl/tree/main/projects/ai-response-evaluator)** — Python CLI for validating structured evaluation records and generating weighted JSON reports from JSONL.
+- **[Dataset Validator](https://github.com/danteodinga958-collab/Dmoc-intl/tree/main/projects/dataset-validator)** — CSV quality checks for required fields, duplicate identifiers, ISO-8601 timestamps, and allowed labels without changing source data.
+
+## Other technical experience
+
 - **Full-stack SaaS platform:** Multi-tenant application with authentication, query optimization, and distributed caching using Next.js, Node.js, PostgreSQL, Redis, and Tailwind CSS.
 - **CAD and electronics:** Mechanical assemblies, multilayer PCB design, and analog-circuit testing using FreeCAD, KiCad, and Ngspice.
 - **GIS and scientific visualization:** Terrain mapping, DICOM segmentation, and volumetric simulation workflows using QGIS, 3D Slicer, and ParaView.
