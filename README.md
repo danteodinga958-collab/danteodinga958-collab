@@ -30,12 +30,21 @@ I work at the intersection of AI evaluation, data quality, and software developm
 - **Programming:** Python, Git, GitHub, unit testing, debugging, CI/CD.
 - **Supporting development:** Next.js, Node.js, PostgreSQL, Redis.
 
+## Professional focus
+
+I build and assess practical workflows across three related areas:
+
+- **AI Evaluation:** rubric-based LLM response assessment, quality scoring, and human review workflows.
+- **Agent Reliability:** trace inspection, tool-call integrity, policy checks, and guardrail outcome analysis.
+- **AI Engineering & Data Quality:** Python validation tools, data integrity checks, automated testing, and reproducible reports.
+
 ## Featured projects
 
-My portfolio contains two focused Python projects:
+Explore the [AI Evaluation, Agent Reliability & Data Quality Portfolio](https://github.com/danteodinga958-collab/Dmoc-intl):
 
-- **[AI Response Evaluation Dashboard](https://github.com/danteodinga958-collab/Dmoc-intl/tree/main/projects/ai-evaluation-dashboard)** — Streamlit dashboard for human-led rubric scoring, dataset validation, weighted analytics, and downloadable reports.
-- **[Dataset Validator](https://github.com/danteodinga958-collab/Dmoc-intl/tree/main/projects/dataset-validator)** — CSV validation for required fields, duplicate identifiers, timestamps, and allowed labels without modifying source data.
+- **[AI Response Evaluation Dashboard](https://github.com/danteodinga958-collab/Dmoc-intl/tree/main/projects/ai-evaluation-dashboard)** — Streamlit dashboard for human-led rubric scoring, weighted analytics, validation, and downloadable reports.
+- **[Dataset Validator](https://github.com/danteodinga958-collab/Dmoc-intl/tree/main/projects/dataset-validator)** — CSV checks for schemas, non-empty and unique identifiers, timezone-aware timestamps, and allowed labels without modifying source data.
+- **[AI Agent Trace Analyzer](https://github.com/danteodinga958-collab/Dmoc-intl/tree/main/projects/ai-agent-trace-analyzer)** — Python analysis of agent trace structure, tool-call/result relationships, tool allowlists, guardrail denials, and failed tool outcomes.
 
 ## Education
 
