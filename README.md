@@ -64,5 +64,6 @@ Murang’a University of Technology | 2022–Present
 
 - **LinkedIn:** [daniel-odinga](https://linkedin.com/in/daniel-odinga-6820b9362)
 - **GitHub:** [@danteodinga958-collab](https://github.com/danteodinga958-collab)
+- **CV:** [Download my professional CV (PDF)](https://github.com/danteodinga958-collab/Dmoc-intl/blob/main/docs/Daniel_M_Odinga_CV.pdf)
 
 I’m interested in opportunities and collaborations in AI evaluation, data annotation, dataset quality, and Python tooling.
