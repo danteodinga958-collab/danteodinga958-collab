@@ -6,7 +6,7 @@
 
 I work at the intersection of AI evaluation, agent reliability, data quality, and software development. My experience includes assessing LLM responses against structured rubrics, annotating and validating datasets, and building Python tools that make AI workflows more reliable and reproducible.
 
-**Explore my portfolio:** [AI Evaluation, Agent Reliability & Data Quality Portfolio](https://github.com/danteodinga958-collab/Dmoc-intl) · [Portfolio website source](https://github.com/danteodinga958-collab/Dmoc-intl/tree/main/docs) — featuring an AI Response Evaluation Dashboard, a CSV Dataset Validator, automated tests, and GitHub Actions.
+**Explore my portfolio:** [AI Evaluation, Agent Reliability & Data Quality Portfolio](https://github.com/danteodinga958-collab/Dmoc-intl) · [Portfolio website source](https://github.com/danteodinga958-collab/Dmoc-intl/tree/main/docs) — featuring four focused Python tools, sample outputs, short walkthrough videos, automated tests, and GitHub Actions.
 
 ## Professional experience
 
@@ -47,6 +47,7 @@ Explore the [AI Evaluation, Agent Reliability & Data Quality Portfolio](https://
 - **[AI Response Evaluation Dashboard](https://github.com/danteodinga958-collab/Dmoc-intl/tree/main/projects/ai-evaluation-dashboard)** — Streamlit dashboard for human-led rubric scoring, weighted analytics, validation, and downloadable reports.
 - **[Dataset Validator](https://github.com/danteodinga958-collab/Dmoc-intl/tree/main/projects/dataset-validator)** — CSV checks for schemas, non-empty and unique identifiers, timezone-aware timestamps, and allowed labels without modifying source data.
 - **[AI Agent Trace Analyzer](https://github.com/danteodinga958-collab/Dmoc-intl/tree/main/projects/ai-agent-trace-analyzer)** — Python analysis of agent trace structure, tool-call/result relationships, tool allowlists, guardrail denials, and failed tool outcomes.
+- **[Inter-Annotator Agreement Analyzer](https://github.com/danteodinga958-collab/Dmoc-intl/tree/main/projects/inter-annotator-agreement-analyzer)** — compares two reviewers' categorical labels using percent agreement and Cohen's kappa, with a confusion matrix and item-level disagreements.
 
 ## Education
 
