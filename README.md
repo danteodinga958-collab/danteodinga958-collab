@@ -9,6 +9,17 @@ I evaluate AI systems, inspect agent behavior, and build reproducible Python too
 
 **Portfolio:** [Live portfolio](https://danteodinga958-collab.github.io/Dmoc-intl/) · [Source repository](https://github.com/danteodinga958-collab/Dmoc-intl)
 
+## Portfolio at a glance
+
+| Project area | Deliverable | Quality evidence |
+|---|---|---|
+| Human-led LLM evaluation | [Streamlit scoring dashboard](https://github.com/danteodinga958-collab/Dmoc-intl/tree/main/projects/ai-evaluation-dashboard) | Weighted reports, CSV/JSON exports, unit tests |
+| Annotation data quality | [CSV dataset validator](https://github.com/danteodinga958-collab/Dmoc-intl/tree/main/projects/dataset-validator) | Schema and value checks, malformed-row reporting |
+| Agent reliability | [JSONL trace analyzer](https://github.com/danteodinga958-collab/Dmoc-intl/tree/main/projects/ai-agent-trace-analyzer) | Tool integrity, allowlist and guardrail checks |
+| Reviewer consistency | [Inter-annotator agreement analyzer](https://github.com/danteodinga958-collab/Dmoc-intl/tree/main/projects/inter-annotator-agreement-analyzer) | Percent agreement, Cohen's kappa and disagreement lists |
+
+Each project includes sample inputs, documented assumptions, reproducible commands, automated tests, and a clear statement of limitations.
+
 ## Professional experience
 
 - **AI Engineer / Evaluator — Handshake AI / Outlier AI** (2025–Present)  
