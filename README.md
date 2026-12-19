@@ -1,12 +1,13 @@
-# Daniel M. Odinga
+# Hi, I'm Daniel M. Odinga
 
-**AI Evaluation & Data Quality Professional | Agent Reliability | Python Developer**
+**AI Evaluation & Data Quality Specialist · Agent Reliability · Python Developer**
 
 [![Python project tests](https://github.com/danteodinga958-collab/Dmoc-intl/actions/workflows/python-tests.yml/badge.svg)](https://github.com/danteodinga958-collab/Dmoc-intl/actions/workflows/python-tests.yml)
+[![Portfolio website](https://github.com/danteodinga958-collab/Dmoc-intl/actions/workflows/deploy-pages.yml/badge.svg)](https://danteodinga958-collab.github.io/Dmoc-intl/)
 
-I work at the intersection of AI evaluation, agent reliability, data quality, and software development. My experience includes assessing LLM responses against structured rubrics, annotating and validating datasets, and building Python tools that make AI workflows more reliable and reproducible.
+I evaluate AI systems, inspect agent behavior, and build reproducible Python tools for dataset and response quality. My work combines structured human judgment with measurable checks, clear limitations, and automated testing.
 
-**Explore my portfolio:** [AI Evaluation, Agent Reliability & Data Quality Portfolio](https://github.com/danteodinga958-collab/Dmoc-intl) · [Portfolio website source](https://github.com/danteodinga958-collab/Dmoc-intl/tree/main/docs) — featuring four focused Python tools, sample outputs, short walkthrough videos, automated tests, and GitHub Actions.
+**Portfolio:** [Live portfolio](https://danteodinga958-collab.github.io/Dmoc-intl/) · [Source repository](https://github.com/danteodinga958-collab/Dmoc-intl)
 
 ## Professional experience
 
