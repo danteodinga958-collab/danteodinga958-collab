@@ -64,7 +64,7 @@ Explore the [AI Evaluation, Agent Reliability & Data Quality Portfolio](https://
 ## Education
 
 **B.Sc. in Electrical and Electronics Engineering**  
-Murang’a University of Technology | 2022–Present
+Colgate University
 
 ## Certifications and skill assessments
 
